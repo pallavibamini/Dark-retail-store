@@ -1,0 +1,37 @@
+# BlackStores AI Platform — Python Dependencies
+
+# --- Backend API ---
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+requests
+
+# --- Database ---
+sqlalchemy
+pyodbc
+
+# --- ML / Data Science ---
+pandas
+numpy
+scikit-learn
+prophet
+
+# --- AI Agents ---
+langchain
+langchain-openai
+openai
+
+# --- Azure Services ---
+azure-search-documents
+azure-identity
+azure-keyvault-secrets
+
+# --- Frontend ---
+streamlit
+plotly
+
+# --- Testing ---
+pytest
+httpx

@@ -1,0 +1,452 @@
+{
+  "1_1": {
+    "product_id": 1,
+    "warehouse_id": 1,
+    "model_path": "1_1.pkl",
+    "mae": 5.887,
+    "mape": 38.276,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:41.835487"
+  },
+  "1_2": {
+    "product_id": 1,
+    "warehouse_id": 2,
+    "model_path": "1_2.pkl",
+    "mae": 7.4927,
+    "mape": 84.4604,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:42.283373"
+  },
+  "1_3": {
+    "product_id": 1,
+    "warehouse_id": 3,
+    "model_path": "1_3.pkl",
+    "mae": 4.2667,
+    "mape": 31.8159,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:42.562431"
+  },
+  "1_4": {
+    "product_id": 1,
+    "warehouse_id": 4,
+    "model_path": "1_4.pkl",
+    "mae": 4.3981,
+    "mape": 42.6806,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:42.872145"
+  },
+  "1_5": {
+    "product_id": 1,
+    "warehouse_id": 5,
+    "model_path": "1_5.pkl",
+    "mae": 6.5253,
+    "mape": 42.166,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:43.188834"
+  },
+  "2_1": {
+    "product_id": 2,
+    "warehouse_id": 1,
+    "model_path": "2_1.pkl",
+    "mae": 5.5334,
+    "mape": 59.9911,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:43.497901"
+  },
+  "2_2": {
+    "product_id": 2,
+    "warehouse_id": 2,
+    "model_path": "2_2.pkl",
+    "mae": 6.6646,
+    "mape": 73.7264,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:43.853152"
+  },
+  "2_3": {
+    "product_id": 2,
+    "warehouse_id": 3,
+    "model_path": "2_3.pkl",
+    "mae": 5.6799,
+    "mape": 42.7659,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:44.149996"
+  },
+  "2_4": {
+    "product_id": 2,
+    "warehouse_id": 4,
+    "model_path": "2_4.pkl",
+    "mae": 3.6213,
+    "mape": 22.4741,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:44.462927"
+  },
+  "2_5": {
+    "product_id": 2,
+    "warehouse_id": 5,
+    "model_path": "2_5.pkl",
+    "mae": 6.0524,
+    "mape": 57.4414,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:44.808146"
+  },
+  "3_1": {
+    "product_id": 3,
+    "warehouse_id": 1,
+    "model_path": "3_1.pkl",
+    "mae": 5.1227,
+    "mape": 25.3006,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:45.172421"
+  },
+  "3_2": {
+    "product_id": 3,
+    "warehouse_id": 2,
+    "model_path": "3_2.pkl",
+    "mae": 3.441,
+    "mape": 27.0613,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:45.488025"
+  },
+  "3_3": {
+    "product_id": 3,
+    "warehouse_id": 3,
+    "model_path": "3_3.pkl",
+    "mae": 4.5095,
+    "mape": 49.8961,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:45.774511"
+  },
+  "3_4": {
+    "product_id": 3,
+    "warehouse_id": 4,
+    "model_path": "3_4.pkl",
+    "mae": 4.2301,
+    "mape": 41.5647,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:46.094975"
+  },
+  "3_5": {
+    "product_id": 3,
+    "warehouse_id": 5,
+    "model_path": "3_5.pkl",
+    "mae": 4.473,
+    "mape": 33.8143,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:46.464049"
+  },
+  "4_1": {
+    "product_id": 4,
+    "warehouse_id": 1,
+    "model_path": "4_1.pkl",
+    "mae": 4.7369,
+    "mape": 37.5062,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:46.838841"
+  },
+  "4_2": {
+    "product_id": 4,
+    "warehouse_id": 2,
+    "model_path": "4_2.pkl",
+    "mae": 4.6614,
+    "mape": 25.6669,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:47.245512"
+  },
+  "4_3": {
+    "product_id": 4,
+    "warehouse_id": 3,
+    "model_path": "4_3.pkl",
+    "mae": 3.6439,
+    "mape": 27.7698,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:47.541602"
+  },
+  "4_4": {
+    "product_id": 4,
+    "warehouse_id": 4,
+    "model_path": "4_4.pkl",
+    "mae": 4.9395,
+    "mape": 34.9201,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:47.915141"
+  },
+  "4_5": {
+    "product_id": 4,
+    "warehouse_id": 5,
+    "model_path": "4_5.pkl",
+    "mae": 6.0794,
+    "mape": 38.1402,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:48.289262"
+  },
+  "5_1": {
+    "product_id": 5,
+    "warehouse_id": 1,
+    "model_path": "5_1.pkl",
+    "mae": 3.3458,
+    "mape": 34.69,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:48.586514"
+  },
+  "5_2": {
+    "product_id": 5,
+    "warehouse_id": 2,
+    "model_path": "5_2.pkl",
+    "mae": 4.3863,
+    "mape": 40.8839,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:48.887446"
+  },
+  "5_3": {
+    "product_id": 5,
+    "warehouse_id": 3,
+    "model_path": "5_3.pkl",
+    "mae": 5.0414,
+    "mape": 42.8533,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:49.244675"
+  },
+  "5_4": {
+    "product_id": 5,
+    "warehouse_id": 4,
+    "model_path": "5_4.pkl",
+    "mae": 4.8887,
+    "mape": 46.3333,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:49.677277"
+  },
+  "5_5": {
+    "product_id": 5,
+    "warehouse_id": 5,
+    "model_path": "5_5.pkl",
+    "mae": 4.2303,
+    "mape": 38.8261,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:50.007769"
+  },
+  "6_1": {
+    "product_id": 6,
+    "warehouse_id": 1,
+    "model_path": "6_1.pkl",
+    "mae": 7.0029,
+    "mape": 72.9002,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:50.393994"
+  },
+  "6_2": {
+    "product_id": 6,
+    "warehouse_id": 2,
+    "model_path": "6_2.pkl",
+    "mae": 6.661,
+    "mape": 71.1283,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:50.678341"
+  },
+  "6_3": {
+    "product_id": 6,
+    "warehouse_id": 3,
+    "model_path": "6_3.pkl",
+    "mae": 3.69,
+    "mape": 36.9766,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:50.989680"
+  },
+  "6_4": {
+    "product_id": 6,
+    "warehouse_id": 4,
+    "model_path": "6_4.pkl",
+    "mae": 6.5701,
+    "mape": 48.4763,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:51.294835"
+  },
+  "6_5": {
+    "product_id": 6,
+    "warehouse_id": 5,
+    "model_path": "6_5.pkl",
+    "mae": 3.2189,
+    "mape": 32.7379,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:51.578556"
+  },
+  "7_1": {
+    "product_id": 7,
+    "warehouse_id": 1,
+    "model_path": "7_1.pkl",
+    "mae": 5.0039,
+    "mape": 35.0258,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:51.873892"
+  },
+  "7_2": {
+    "product_id": 7,
+    "warehouse_id": 2,
+    "model_path": "7_2.pkl",
+    "mae": 3.1897,
+    "mape": 28.2025,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:52.204824"
+  },
+  "7_3": {
+    "product_id": 7,
+    "warehouse_id": 3,
+    "model_path": "7_3.pkl",
+    "mae": 3.0316,
+    "mape": 19.8613,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:52.528152"
+  },
+  "7_4": {
+    "product_id": 7,
+    "warehouse_id": 4,
+    "model_path": "7_4.pkl",
+    "mae": 4.6468,
+    "mape": 24.1339,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:52.922619"
+  },
+  "7_5": {
+    "product_id": 7,
+    "warehouse_id": 5,
+    "model_path": "7_5.pkl",
+    "mae": 3.8559,
+    "mape": 21.1144,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:53.231548"
+  },
+  "8_1": {
+    "product_id": 8,
+    "warehouse_id": 1,
+    "model_path": "8_1.pkl",
+    "mae": 2.9134,
+    "mape": 18.406,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:53.569921"
+  },
+  "8_2": {
+    "product_id": 8,
+    "warehouse_id": 2,
+    "model_path": "8_2.pkl",
+    "mae": 5.0016,
+    "mape": 50.3261,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:53.944560"
+  },
+  "8_3": {
+    "product_id": 8,
+    "warehouse_id": 3,
+    "model_path": "8_3.pkl",
+    "mae": 4.5507,
+    "mape": 28.7727,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:54.242290"
+  },
+  "8_4": {
+    "product_id": 8,
+    "warehouse_id": 4,
+    "model_path": "8_4.pkl",
+    "mae": 4.2643,
+    "mape": 39.5951,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:54.573838"
+  },
+  "8_5": {
+    "product_id": 8,
+    "warehouse_id": 5,
+    "model_path": "8_5.pkl",
+    "mae": 3.7224,
+    "mape": 24.3586,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:55.005242"
+  },
+  "9_1": {
+    "product_id": 9,
+    "warehouse_id": 1,
+    "model_path": "9_1.pkl",
+    "mae": 2.9786,
+    "mape": 18.1224,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:55.335642"
+  },
+  "9_2": {
+    "product_id": 9,
+    "warehouse_id": 2,
+    "model_path": "9_2.pkl",
+    "mae": 5.6496,
+    "mape": 80.6397,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:55.662396"
+  },
+  "9_3": {
+    "product_id": 9,
+    "warehouse_id": 3,
+    "model_path": "9_3.pkl",
+    "mae": 4.0059,
+    "mape": 24.4578,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:55.950626"
+  },
+  "9_4": {
+    "product_id": 9,
+    "warehouse_id": 4,
+    "model_path": "9_4.pkl",
+    "mae": 3.1287,
+    "mape": 25.7346,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:56.289742"
+  },
+  "9_5": {
+    "product_id": 9,
+    "warehouse_id": 5,
+    "model_path": "9_5.pkl",
+    "mae": 5.6101,
+    "mape": 70.382,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:56.587025"
+  },
+  "10_1": {
+    "product_id": 10,
+    "warehouse_id": 1,
+    "model_path": "10_1.pkl",
+    "mae": 4.8023,
+    "mape": 38.6435,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:56.856483"
+  },
+  "10_2": {
+    "product_id": 10,
+    "warehouse_id": 2,
+    "model_path": "10_2.pkl",
+    "mae": 5.2986,
+    "mape": 61.2884,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:57.160316"
+  },
+  "10_3": {
+    "product_id": 10,
+    "warehouse_id": 3,
+    "model_path": "10_3.pkl",
+    "mae": 5.3747,
+    "mape": 55.2654,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:57.465934"
+  },
+  "10_4": {
+    "product_id": 10,
+    "warehouse_id": 4,
+    "model_path": "10_4.pkl",
+    "mae": 4.9861,
+    "mape": 40.9801,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:57.750592"
+  },
+  "10_5": {
+    "product_id": 10,
+    "warehouse_id": 5,
+    "model_path": "10_5.pkl",
+    "mae": 3.4542,
+    "mape": 23.7899,
+    "data_points": 91,
+    "trained_at": "2026-05-07T08:41:58.029023"
+  }
+}
